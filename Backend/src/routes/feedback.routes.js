@@ -1,0 +1,1 @@
+const r=require("express").Router(),auth=require("../middlewares/auth"),c=require("../controllers/feedback.controller");r.use(auth);r.get("/",c.list);r.post("/",c.create);r.get("/dashboard",c.dashboard);module.exports=r;
