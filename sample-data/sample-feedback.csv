@@ -1,0 +1,5 @@
+customer_name,rating,comment,source
+Sample Customer A,5,"Friendly staff and excellent quality",Synthetic demo
+Sample Customer B,2,"Delivery was late and packaging was damaged",Synthetic demo
+Sample Customer C,4,"Good product, slightly expensive",Synthetic demo
+Sample Customer D,3,"Average experience, support was slow",Synthetic demo
