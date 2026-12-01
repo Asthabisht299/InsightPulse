@@ -1,0 +1,1 @@
+All sample rows are synthetic examples for software testing. They are not real reviews, survey responses, or market research evidence.
