@@ -1,0 +1,1 @@
+const mongoose=require("mongoose");module.exports=mongoose.model("Business",new mongoose.Schema({owner:{type:mongoose.Schema.Types.ObjectId,ref:"User",required:true,index:true},businessName:{type:String,required:true,trim:true,maxlength:120},category:{type:String,default:"Other"},description:{type:String,default:""}},{timestamps:true}));
